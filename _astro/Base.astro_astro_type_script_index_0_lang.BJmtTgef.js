@@ -1,0 +1,1 @@
+import{t as e}from"./scroll.BzOMj9cg.js";e();
